@@ -13,9 +13,11 @@ In this line, we import the sakshSendEmail function from the saksh-mailer packag
 
 ## 2. Defining Email Details
 
+```
 const recipient = 'recipient@example.com';
 const subject = 'Test Email';
 const message = 'This is a test email.';
+```
 
 Here, we define three constants: recipient, subject, and message. These constants hold the details of the email we want to send. The recipient is the email address of the person who will receive the email. The subject is the title of the email, which gives the recipient an idea of what the email is about. The message is the body of the email, which contains the actual content we want to send. In this example, the message is a simple text saying, "This is a test email."
 
